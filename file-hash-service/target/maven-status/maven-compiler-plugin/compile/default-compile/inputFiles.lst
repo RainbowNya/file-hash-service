@@ -1,0 +1,9 @@
+C:\WorkSpace\IdeaProjects\file-hash-service\src\main\java\com\my\filehashservice\constant\MqConstant.java
+C:\WorkSpace\IdeaProjects\file-hash-service\src\main\java\com\my\filehashservice\service\impl\SysFileInfoServiceImpl.java
+C:\WorkSpace\IdeaProjects\file-hash-service\src\main\java\com\my\filehashservice\listener\FileHashCalculationConsumer.java
+C:\WorkSpace\IdeaProjects\file-hash-service\src\main\java\com\my\filehashservice\dto\FileHashMessage.java
+C:\WorkSpace\IdeaProjects\file-hash-service\src\main\java\com\my\filehashservice\FileHashServiceApplication.java
+C:\WorkSpace\IdeaProjects\file-hash-service\src\main\java\com\my\filehashservice\service\SysFileInfoService.java
+C:\WorkSpace\IdeaProjects\file-hash-service\src\main\java\com\my\filehashservice\controller\FileHashController.java
+C:\WorkSpace\IdeaProjects\file-hash-service\src\main\java\com\my\filehashservice\config\SwaggerConfig.java
+C:\WorkSpace\IdeaProjects\file-hash-service\src\main\java\com\my\filehashservice\config\AwsS3Config.java

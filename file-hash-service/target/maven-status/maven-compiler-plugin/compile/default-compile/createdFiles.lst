@@ -1,0 +1,9 @@
+com\my\filehashservice\controller\FileHashController.class
+com\my\filehashservice\config\SwaggerConfig.class
+com\my\filehashservice\dto\FileHashMessage.class
+com\my\filehashservice\config\AwsS3Config.class
+com\my\filehashservice\service\SysFileInfoService.class
+com\my\filehashservice\FileHashServiceApplication.class
+com\my\filehashservice\constant\MqConstant.class
+com\my\filehashservice\service\impl\SysFileInfoServiceImpl.class
+com\my\filehashservice\listener\FileHashCalculationConsumer.class
